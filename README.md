@@ -51,6 +51,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Stable Beluga](https://huggingface.co/stabilityai/StableBeluga1-Delta) - A finetuned LLamma 65B model
 - [Stable Beluga 2](https://huggingface.co/stabilityai/StableBeluga2) - A finetuned LLamma2 70B model
 - [GPT-4o Mini](https://altern.ai/ai/gpt-4o-mini) - *[Review on Altern](https://altern.ai/ai/gpt-4o-mini)* - Advancing cost-efficient intelligence
+- [Veselo AI](https://veselo.ai/en/) - Unified multi-modal AI API gateway and studio (304 live models across 40 providers: text, video, image, TTS, music, STT, embeddings, rerank) with pay-as-you-go billing and OAuth 2.1 remote MCP server. #api
 
 
 ### Chatbots
